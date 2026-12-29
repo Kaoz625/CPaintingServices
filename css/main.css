@@ -82,9 +82,9 @@ p  { max-width: 68ch; }
 .btn:active { transform: translateY(1px); }
 
 .btn-primary {
-  background: var(--accent);
+  background: #c55408;
   color: var(--white);
-  border-color: var(--accent);
+  border-color: #c55408;
 }
 .btn-primary:hover { background: var(--accent-dk); border-color: var(--accent-dk); }
 
@@ -238,7 +238,7 @@ p  { max-width: 68ch; }
   font-weight: 700;
   letter-spacing: .12em;
   text-transform: uppercase;
-  color: var(--accent);
+  color: #b34c08;
   margin-bottom: .75rem;
 }
 .section-header h2 { margin-bottom: .75rem; }
@@ -281,7 +281,7 @@ p  { max-width: 68ch; }
 .service-link {
   font-size: .88rem;
   font-weight: 600;
-  color: var(--accent);
+  color: #c55408;
   display: flex;
   align-items: center;
   gap: .3rem;
@@ -439,7 +439,7 @@ details[open] summary::after { content: '−'; }
 
 /* ─── CTA Band ───────────────────────────────────────────── */
 .cta-band {
-  background: var(--accent);
+  background: #b14c08;
   color: var(--white);
   padding: 4rem 0;
   text-align: center;
@@ -549,7 +549,7 @@ details[open] summary::after { content: '−'; }
 .footer-bottom a { color: rgba(255,255,255,.5); text-decoration: none; }
 .footer-bottom a:hover { color: var(--white); }
 .footer-built-by { font-size: .82rem; }
-.footer-built-by a { color: rgba(255,255,255,.5); text-decoration: none; }
+.footer-built-by a { color: rgba(255,255,255,.5); text-decoration: underline; }
 .footer-built-by a:hover { color: var(--white); }
 
 /* ─── Yelp Badge ─────────────────────────────────────────── */
